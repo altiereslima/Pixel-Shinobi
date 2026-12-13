@@ -1,0 +1,5 @@
+/target/
+*.exe
+*.pdb
+*.cfg
+/pixel_shinobi_shot_*.png

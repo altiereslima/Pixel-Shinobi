@@ -1,0 +1,23 @@
+[package]
+name = "pixel-shinobi"
+version = "0.1.0"
+edition = "2021"
+description = "Pixel Shinobi — jogo de luta em pixel art com física Verlet"
+
+[features]
+default = ["art480"]
+art480 = ["image/jpeg"]
+
+[dependencies]
+macroquad = "0.4"
+
+[build-dependencies]
+image = { version = "0.24.9", default-features = false, features = ["png"] }
+
+[dev-dependencies]
+image = { version = "0.24.9", default-features = false, features = ["webp", "jpeg"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
